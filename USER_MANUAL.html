@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DW FT8 v0.0.1 BETA — Complete User Manual by W3VAD</title>
+<title>DW FT8 v0.0.2 BETA — Complete User Manual by W3VAD</title>
 <style>
   :root { --bg:#090C14; --panel:#101624; --border:#263554; --cyan:#00E5FF; --green:#2DF59A; --amber:#FFB020; --mag:#FF3EC8; --text:#E6EEF8; --dim:#8FA2BF; }
   * { box-sizing: border-box; }
@@ -39,7 +39,7 @@
     <div>
       <h1>DW FT8 — Complete User Manual</h1>
       <div style="color:#C8D6EA;margin-top:4px;">Standalone Windows FT8 / FT4 Transceiver Cockpit by <strong>W3VAD</strong></div>
-      <span class="badge">v0.0.1 BETA · Single App · Zero External Dependencies</span>
+      <span class="badge">v0.0.2 BETA · Single App · Zero External Dependencies</span>
     </div>
   </header>
 
@@ -111,7 +111,7 @@
     <tr><td><strong>Xiegu (5)</strong></td><td>Native CI-V Binary</td><td>G90 (70h), X6100 (A4h), X6200 (A4h), X5105, G106</td></tr>
     <tr><td><strong>Elecraft (4)</strong></td><td>ASCII CAT</td><td>K4 / K4D, K3 / K3S, KX3, KX2</td></tr>
     <tr><td><strong>Flex / QRP / SDR (4)</strong></td><td>ASCII CAT</td><td>FlexRadio 6000/8000 (SmartSDR CAT), QRP Labs QMX/QDX, (tr)uSDX, SunSDR2</td></tr>
-    <tr><td><strong>Universal (2)</strong></td><td>VOX / TCP</td><td>VOX / Audio-Only (SignaLink, Digirig, any rig), Rigctld / Flrig TCP (<code>127.0.0.1:4532</code>)</td></tr>
+    <tr><td><strong>Universal (2)</strong></td><td>VOX / TCP</td><td>VOX / Audio-Only (SignaLink, Digirig, any rig), Rigctld / Flrig TCP (<code>127.0.0.2:4532</code>)</td></tr>
   </table>
 
   <div class="warn"><strong>Two golden rules for IC-7300 &amp; Yaesu:</strong><br>
@@ -147,17 +147,17 @@
     <h2 style="margin:0 0 8px;border:none;color:#2DF59A;">Ready to Run DW FT8?</h2>
     <p style="color:#C8D6EA;margin:0 0 16px;">Self-contained Windows x64 installer — zero Python, zero WSJT-X, zero Flrig required.</p>
     <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
-      <a href="https://github.com/davew41-beep/dw-ft8/releases/download/v0.0.1/DW_FT8_Setup_0.0.1.zip" style="display:inline-block;background:#185C45;border:1.5px solid #2DF59A;color:#fff;text-decoration:none;font-weight:800;font-size:15px;padding:11px 24px;border-radius:8px;">⬇ Windows x64 (Installer)</a>
-      <a href="https://github.com/davew41-beep/dw-ft8/releases/download/v0.0.1/DW-FT8-0.0.1-linux-x64.tar.gz" style="display:inline-block;background:#16304A;border:1.5px solid #00E5FF;color:#00E5FF;text-decoration:none;font-weight:800;font-size:14px;padding:11px 18px;border-radius:8px;">⬇ Linux x64 (.tar.gz)</a>
-      <a href="https://github.com/davew41-beep/dw-ft8/releases/download/v0.0.1/DW-FT8-0.0.1-raspberry-pi-arm64.tar.gz" style="display:inline-block;background:#3B1F2E;border:1.5px solid #FF3EC8;color:#FF3EC8;text-decoration:none;font-weight:800;font-size:14px;padding:11px 18px;border-radius:8px;">⬇ Raspberry Pi arm64 (.tar.gz)</a>
-      <a href="https://github.com/davew41-beep/dw-ft8/releases/tag/v0.0.1" style="display:inline-block;background:#15223B;border:1px solid #00E5FF;color:#00E5FF;text-decoration:none;font-weight:700;font-size:14px;padding:11px 18px;border-radius:8px;">GitHub Release ↗</a>
+      <a href="https://github.com/davew41-beep/dw-ft8/releases/download/v0.0.2/DW_FT8_Setup_0.0.2.zip" style="display:inline-block;background:#185C45;border:1.5px solid #2DF59A;color:#fff;text-decoration:none;font-weight:800;font-size:15px;padding:11px 24px;border-radius:8px;">⬇ Windows x64 (Installer)</a>
+      <a href="https://github.com/davew41-beep/dw-ft8/releases/download/v0.0.2/DW-FT8-0.0.2-linux-x64.tar.gz" style="display:inline-block;background:#16304A;border:1.5px solid #00E5FF;color:#00E5FF;text-decoration:none;font-weight:800;font-size:14px;padding:11px 18px;border-radius:8px;">⬇ Linux x64 (.tar.gz)</a>
+      <a href="https://github.com/davew41-beep/dw-ft8/releases/download/v0.0.2/DW-FT8-0.0.2-raspberry-pi-arm64.tar.gz" style="display:inline-block;background:#3B1F2E;border:1.5px solid #FF3EC8;color:#FF3EC8;text-decoration:none;font-weight:800;font-size:14px;padding:11px 18px;border-radius:8px;">⬇ Raspberry Pi arm64 (.tar.gz)</a>
+      <a href="https://github.com/davew41-beep/dw-ft8/releases/tag/v0.0.2" style="display:inline-block;background:#15223B;border:1px solid #00E5FF;color:#00E5FF;text-decoration:none;font-weight:700;font-size:14px;padding:11px 18px;border-radius:8px;">GitHub Release ↗</a>
       <a href="radio.html" style="display:inline-block;background:#1B263D;border:1px solid #445670;color:#E6EEF8;text-decoration:none;font-weight:600;font-size:14px;padding:11px 18px;border-radius:8px;">← Radio Suite</a>
     </div>
-    <p style="color:#8FA2BF;font-size:12px;margin:14px 0 0;">Linux / Pi: extract archive, run <code>chmod +x dw-ft8 &amp;&amp; ./dw-ft8</code>, then open <code>http://127.0.0.1:8788</code>. (Note: Linux/Pi v0.0.1 is the beta DEMO/LDPC/ADIF web cockpit — full live radio soundcard RX/TX &amp; CAT are in the Windows installer.)</p>
+    <p style="color:#8FA2BF;font-size:12px;margin:14px 0 0;">Linux / Pi: extract archive, run <code>chmod +x dw-ft8 &amp;&amp; ./dw-ft8</code>, then open <code>http://127.0.0.2:8788</code>. (Note: Linux/Pi v0.0.2 is the beta DEMO/LDPC/ADIF web cockpit — full live radio soundcard RX/TX &amp; CAT are in the Windows installer.)</p>
   </div>
 
   <footer>
-    <strong>DW FT8 v0.0.1 BETA</strong> by W3VAD · <a href="https://dwvoiceboard.com">dwvoiceboard.com</a> · Free Ham Radio Software<br>
+    <strong>DW FT8 v0.0.2 BETA</strong> by W3VAD · <a href="https://dwvoiceboard.com">dwvoiceboard.com</a> · Free Ham Radio Software<br>
     Enjoying the app? Tip the shack on Venmo: <a href="https://account.venmo.com/u/Davew41"><strong>@Davew41</strong></a>
   </footer>
 </div>

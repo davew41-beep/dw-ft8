@@ -1,5 +1,18 @@
 # DW FT8 Changelog
 
+## v0.0.2 BETA (2027-01-01)
+- **New `HELP ▾` dropdown menu** right in the top bar (custom dark gold-bordered template, zero white gutter) with direct access to:
+  - **Quick Start Guide (PDF)** — 6-page illustrated step-by-step guide with real annotated window-only screenshots (`①`–`⑤`).
+  - **Connecting & Using Your Radio (PDF)** — 4-page illustrated radio setup guide including **AnyTone AT-6666 Pro + W2IHY iBox** wiring & menu cheat-sheet.
+  - **Full User Manual (HTML)**, **Animated Video Wizard (3x)**, and **Live On-Screen Arrow Wizard**.
+- Both PDF guides & HTML manual are **embedded directly inside `DW FT8.exe`** and extract to cleaner-proof `{app}\help\` beside the EXE (never `%TEMP%` or `%LocalAppData%`).
+- **Top bar layout tightened** so every control (`CALL`, `GRID`, `FT8/FT4`, `DEMO BAND`, theme switcher, `ATC`, UTC clock, `VIDEO WIZ`, `WIZARD`, `LOGBOOK`, `AUDIO / RIG`, **`HELP ▾`**) fits cleanly with zero clipping.
+- **New `Dir` (0–360° beam heading)** column next to `km` in `BAND ACTIVITY`.
+- **Widened `Message` column (`168 px`)** so full messages like `CQ POTA <N0CALL> EN34` never truncate.
+- **DX World Map label polish** — reserved home grid (`FN10`) label below the pin and clamped right-edge labels (`VK3ABC`) cleanly inside the border.
+- **Included features from latest `v0.0.1` refresh:** Automatic Time Correction (`ATC`), `Snap 50/90Hz` + `Neon / Turbo / Amber` waterfall palettes, `CQ / CQ DX / CQ POTA / CQ SOTA / CQ IOTA` addendum dropdown, `1 Row/Stn` dedup + `Odds` column, duplicate-safe ADIF logging in `{app}\logbook\`.
+- **All 3 platforms updated:** Windows x64 installer (`.zip`), Linux x64 (`.tar.gz`), and Raspberry Pi `arm64` (`.tar.gz`).
+
 ## v0.0.1 BETA (2026-12-31)
 - Initial public beta release of **DW FT8** standalone Windows FT8/FT4 transceiver cockpit.
 - Native x64 FT8/FT4 GFSK encoder & LDPC decoder (`dw_ft8_engine.dll`, MIT `ft8_lib`).
