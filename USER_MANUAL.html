@@ -51,7 +51,7 @@
       <li><strong>Live Adaptive Waterfall (200–3000 Hz)</strong> with clickable stacked callsign pins &amp; 1-click <code>AUTO SLOT</code></li>
       <li><strong>Built-in Live DX World Map</strong> with great-circle arcs &amp; pulsing pins (zero browser bloat)</li>
       <li><strong>Backlit Analog S-Meter</strong> sweeping live with incoming RX signal level</li>
-      <li><strong>Smart Color Alerts &amp; Filters:</strong> CQ, NEW GRID, CALLING YOU, B4 (worked before), IN QSO</li>
+      <li><strong>Smart Color Alerts, Deduplication &amp; Odds:</strong> <code>1 Row/Stn</code> toggle, live PSK Reporter <code>Odds</code> column (<code>GOOD* / GOOD / FAIR / LONG</code>), award-priority sorting, and filters (CQ Only, Hide B4, Hide In-QSO)</li>
       <li><strong>1-Click <code>[Work]</code> / <code>[Log]</code> Buttons &amp; Auto-Sequencer</strong> (TX1–TX6) with automatic ADIF logging</li>
       <li><strong>Live NTP UTC Clock-Drift Meter</strong> (green &lt;±500 ms, amber 500–1000 ms, red &gt;±1000 ms)</li>
       <li><strong>45 Built-in Radio Profiles + Native Icom CI-V Binary + Auto-Detect + Test CAT / Test PTT</strong></li>
@@ -87,6 +87,14 @@
     <code>K1JT W3VAD R-05</code> = "Roger your report, I hear you at -05 dB."<br>
     <code>RR73 / 73</code> = "Confirmed, thanks, best regards — QSO complete &amp; logged!"
   </div>
+
+  <h3>Smart Ranking, 1 Row/Stn &amp; Propagation Odds (No Cloud Login Required!)</h3>
+  <table>
+    <tr><th>Feature</th><th>What It Does</th></tr>
+    <tr><td><strong><code>1 Row/Stn</code></strong> (ON by default)</td><td>Shows <strong>one row per station</strong> instead of a scrolling wall of duplicate repeats. Uncheck it anytime to see every raw decoded transmission.</td></tr>
+    <tr><td><strong>Award-Priority Sort</strong></td><td>Automatically floats the stations you care about to the top: <strong>CALLING YOU → NEW GRID → CQ → IN QSO → B4</strong>, strongest SNR first within each group.</td></tr>
+    <tr><td><strong><code>Odds</code> Column</strong></td><td>Checks live <strong>PSK Reporter</strong> spots (<code>retrieve.pskreporter.info</code> — zero login, zero cloud account) every 2 minutes: <strong><code>GOOD*</code></strong> (green) means that station or a nearby grid actually heard you recently. Offline / in DEMO mode it falls back cleanly to SNR: <strong><code>GOOD</code></strong> (≥ −8 dB), <strong><code>FAIR</code></strong> (−9 to −15 dB), <strong><code>LONG</code></strong> (&lt; −15 dB).</td></tr>
+  </table>
 
   <h2>3. Connecting Your Real Radio (AUDIO / RIG)</h2>
   <p>Click <strong>AUDIO / RIG</strong> in the top-right bar. Click <strong>AUTO-DETECT RADIO AUDIO &amp; USB COM PORT</strong> first — DW FT8 scans the Windows Registry for real USB chip names (<code>Silicon Labs CP210x</code>, <code>FTDI</code>, <code>CH340</code>, Yaesu <code>Enhanced</code> vs <code>Standard</code>) and picks your radio's USB Audio CODEC automatically.</p>
