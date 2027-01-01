@@ -4,12 +4,12 @@ By **W3VAD** · Free Ham Radio Software · [dwvoiceboard.com](https://dwvoiceboa
 
 > **Binary Release Only** — download `DW_FT8_Setup_0.0.1.zip` from [Releases](https://github.com/davew41-beep/dw-ft8/releases/latest), unzip, and run `DW_FT8_Setup_0.0.1.exe`. Everything is self-contained — zero external installs, zero Python, zero WSJT-X/GridTracker/Flrig required.
 
-![DW FT8 Splash](screenshots/splash.png)
-![DW FT8 Main Cockpit — DW Neon](screenshots/main-neon.png)
-![DW FT8 Main Cockpit — Nixie Tube](screenshots/main-nixie.png)
-![DW FT8 Video Wizard](screenshots/video-wizard.png)
-![DW FT8 Interactive Wizard](screenshots/wizard.png)
-![DW FT8 Audio & Rig Setup](screenshots/rig-setup.png)
+![DW FT8 Splash](screenshots/splash-v001.png)
+![DW FT8 Main Cockpit — DW Neon](screenshots/main-neon-v001.png)
+![DW FT8 Main Cockpit — Nixie Tube](screenshots/main-nixie-v001.png)
+![DW FT8 Video Wizard](screenshots/video-wizard-v001.png)
+![DW FT8 Interactive Wizard](screenshots/wizard-v001.png)
+![DW FT8 Audio & Rig Setup](screenshots/rig-setup-v001.png)
 
 ## Features
 - **Native FT8 & FT4 LDPC Encoder/Decoder** (`dw_ft8_engine.dll` built on MIT `ft8_lib`)
