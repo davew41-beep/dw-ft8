@@ -1,5 +1,13 @@
 # DW FT8 Changelog
 
+## v0.0.3 BETA (2027-01-01)
+- **Built-in Bottom Video Recorder Strip (`● REC VIDEO`)** — zero OBS needed, records **ONLY the `DW FT8` window** straight to YouTube-ready MP4 (auto **RTX NVENC** / `x264`).
+- **Dark neon resolution pills:** `Native` | `1080p` | `720p` | `4K` (no standalone audio button — video-only strip keeps the UI clean).
+- **`SaveFileDialog` picker:** choose the exact folder & filename every time (remembers your last folder; defaults to `{app}\recordings\`; temp mux files stay in that same folder, never `%TEMP%` or `%LocalAppData%`).
+- **Embedded `ffmpeg.exe`** extracts to `{app}\tools\` beside the EXE on first record (never `%TEMP%`).
+- **Linux x64 & Raspberry Pi (`arm64`) `● REC VIDEO` bar:** records the `DW FT8` browser tab using built-in `MediaRecorder` + `showSaveFilePicker` (zero `ffmpeg` install needed — you pick where to save).
+- **Updated `DW FT8` spotlight on website** + automatic `F9` / startup update check.
+
 ## v0.0.2 BETA (2027-01-01)
 - **New `HELP ▾` dropdown menu** right in the top bar (custom dark gold-bordered template, zero white gutter) with direct access to:
   - **Quick Start Guide (PDF)** — 6-page illustrated step-by-step guide with real annotated window-only screenshots (`①`–`⑤`).

@@ -1,8 +1,8 @@
-# DW FT8 v0.0.2 BETA — Standalone FT8 / FT4 Transceiver Cockpit
+# DW FT8 v0.0.3 BETA — Standalone FT8 / FT4 Transceiver Cockpit
 
 By **W3VAD** · Free Ham Radio Software · [dwvoiceboard.com](https://dwvoiceboard.com)
 
-> **Binary Release Only** — download `DW_FT8_Setup_0.0.2.zip` (Windows), `DW-FT8-0.0.2-linux-x64.tar.gz` (Linux x64), or `DW-FT8-0.0.2-raspberry-pi-arm64.tar.gz` (Raspberry Pi) from [Releases](https://github.com/davew41-beep/dw-ft8/releases/latest). Everything is self-contained — zero external installs, zero Python, zero WSJT-X/GridTracker/Flrig required.
+> **Binary Release Only** — download `DW_FT8_Setup_0.0.3.zip` (Windows), `DW-FT8-0.0.3-linux-x64.tar.gz` (Linux x64), or `DW-FT8-0.0.3-raspberry-pi-arm64.tar.gz` (Raspberry Pi) from [Releases](https://github.com/davew41-beep/dw-ft8/releases/latest). Everything is self-contained — zero external installs, zero Python, zero WSJT-X/GridTracker/Flrig required.
 
 ![DW FT8 Splash](screenshots/splash-v001.png)
 ![DW FT8 Main Cockpit — DW Neon](screenshots/main-neon-v001.png)
@@ -23,6 +23,7 @@ By **W3VAD** · Free Ham Radio Software · [dwvoiceboard.com](https://dwvoiceboa
 - **Built-in ADIF 3.1.4 Logbook** with `B4` / `NEW GRID` / `IN QSO` tracking & 1-click `.adi` export
 - **Self-Driving `VIDEO WIZARD` + On-Screen Arrow `WIZARD` + Built-in `DEMO BAND`** (works with zero antenna!)
 - **Auto-Update Check:** silent check on startup + press **`F9`** anytime
+- **Built-in Window-Only `● REC VIDEO` Bar** (`Native` / `1080p` / `720p` / `4K`, auto RTX NVENC / `x264`, pick where to save via Save dialog — zero OBS needed; Linux/Pi uses browser `MediaRecorder`)
 - **Built-in `HELP ▾` Menu with 2 Illustrated PDF Guides** (`Quick Start Guide.pdf` + `Connecting & Using Your Radio.pdf`) embedded inside the EXE (`{app}\help\`, never `%TEMP%`)
 - **Full Embedded HTML User Manual** included inside the installer (`USER_MANUAL.html`)
 
