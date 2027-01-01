@@ -7,6 +7,8 @@ By **W3VAD** · Free Ham Radio Software · [dwvoiceboard.com](https://dwvoiceboa
 ![DW FT8 Splash](screenshots/splash.png)
 ![DW FT8 Main Cockpit — DW Neon](screenshots/main-neon.png)
 ![DW FT8 Main Cockpit — Nixie Tube](screenshots/main-nixie.png)
+![DW FT8 Video Wizard](screenshots/video-wizard.png)
+![DW FT8 Interactive Wizard](screenshots/wizard.png)
 ![DW FT8 Audio & Rig Setup](screenshots/rig-setup.png)
 
 ## Features
