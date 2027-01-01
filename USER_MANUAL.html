@@ -55,7 +55,10 @@
       <li><strong>1-Click <code>[Work]</code> / <code>[Log]</code> Buttons &amp; Auto-Sequencer</strong> (TX1–TX6) with automatic ADIF logging</li>
       <li><strong>Live NTP UTC Clock-Drift Meter</strong> (green &lt;±500 ms, amber 500–1000 ms, red &gt;±1000 ms)</li>
       <li><strong>45 Built-in Radio Profiles + Native Icom CI-V Binary + Auto-Detect + Test CAT / Test PTT</strong></li>
-      <li><strong>4 Full-Window Faceplate Themes:</strong> DW Neon, Nixie Tube, Contest Rack, Crimson</li>
+      <li><strong>4 Full-Window Faceplate Themes:</strong> DW Neon, Nixie Tube, Contest Rack, Crimson + <strong>3 Waterfall Palettes</strong> (Neon, Turbo, Amber) &amp; <strong>50/90 Hz Snap</strong></li>
+      <li><strong>Automatic Time Correction (ATC):</strong> Compensates for PC clock drift automatically (no more missed decodes!)</li>
+      <li><strong>CQ Addendum Picker:</strong> Call <code>CQ</code>, <code>CQ DX</code>, <code>CQ POTA</code>, <code>CQ SOTA</code>, or <code>CQ IOTA</code> in 1 click</li>
+      <li><strong>Duplicate-Safe ADIF Logbook:</strong> Re-logging the same Call/Band/Mode updates the entry instead of creating duplicates</li>
       <li><strong>Self-Driving <code>VIDEO WIZARD</code> + On-Screen Arrow <code>WIZARD</code> + Built-in <code>DEMO BAND</code></strong></li>
     </ul>
   </div>
@@ -128,12 +131,16 @@
   <h2>5. Built-in ADIF 3.1.4 Logbook</h2>
   <p>Completed QSOs and settings save automatically right inside the <code>logbook\</code> subfolder beside the program (<code>logbook\dw_ft8_log.adi</code>) — <strong>never</strong> in <code>%TEMP%</code> or <code>%LocalAppData%</code>, so cleaner programs like CCleaner will never wipe your log or settings. Click <strong>LOGBOOK</strong> anytime to view your contacts or click <strong>EXPORT ADIF (.adi)</strong> to upload directly to LoTW, QRZ, eQSL, or ClubLog.</p>
 
-  <h2>6. Controls, Themes &amp; Updates</h2>
+  <h2>6. Controls, Themes, Waterfall &amp; Updates</h2>
   <ul>
-    <li><code>F9</code> — Check GitHub Releases for a newer version of DW FT8 (silent check also runs at startup).</li>
-    <li><strong>Click Waterfall</strong> — Sets RX frequency (hold <code>Shift</code> to move RX only when Unlocked).</li>
+    <li><strong>Automatic Time Correction (<code>ATC</code>):</strong> Shifts DW FT8's own 15 s / 7.5 s slot timer to real NTP UTC automatically — even if your Windows clock is off by a second or two, the green <code>ATC</code> badge locks you onto the exact FT8 boundary.</li>
+    <li><strong>Waterfall Snap (<code>50/90 Hz</code>) &amp; Palettes:</strong> Keep <code>Snap 50/90Hz</code> checked so clicks land cleanly on FT8 (50 Hz) or FT4 (90 Hz) spacing. Pick between <code>Neon</code>, <code>Turbo</code>, and <code>Amber</code> waterfall palettes right in the waterfall header.</li>
+    <li><strong>CQ Addendum Picker:</strong> Select <code>CQ</code>, <code>CQ DX</code>, <code>CQ POTA</code>, <code>CQ SOTA</code>, or <code>CQ IOTA</code> beside <strong>CALL CQ</strong> to update <code>TX6</code> automatically.</li>
+    <li><strong>Two Built-In Wizards:</strong> <strong>VIDEO WIZARD</strong> plays a slow 3× animated walkthrough with a moving cursor; <strong>WIZARD</strong> puts live green highlight boxes and arrows directly on your buttons.</li>
     <li><strong>Click any Waterfall Callsign Pin</strong> — Immediately arms a QSO reply to that station.</li>
-    <li><strong>4 Themes</strong> — Switch live between <code>DW Neon</code>, <code>Nixie Tube</code>, <code>Contest Rack</code>, and <code>Crimson</code>.</li>
+    <li><strong>4 Full-Window Faceplate Themes</strong> — <code>DW Neon</code>, <code>Nixie Tube</code>, <code>Contest Rack</code>, and <code>Crimson</code>.</li>
+    <li><strong>Duplicate-Safe Logging</strong> — Logging the same Call + Band + Mode on the same UTC day updates the existing entry instead of duplicating it. Practice <code>DEMO</code> QSOs stay strictly in memory with a <strong>CLEAR DEMO</strong> button so your real <code>logbook\dw_ft8_log.adi</code> stays spotless.</li>
+    <li><code>F9</code> — Check GitHub Releases for a newer version of DW FT8 (silent check also runs at startup).</li>
   </ul>
 
   <div class="card" style="text-align:center;border-color:#2DF59A;margin-top:28px;padding:24px;">
